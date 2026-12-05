@@ -20,10 +20,6 @@ The app uses a local `data/db.json` file. Keep shop data private; it is intentio
 
 ## Ticket fixes
 
-1. **Invoice GST and total:** Reuse checkout pricing for HSN GST, capped coupon discounts, and totals.
-2. **Order history and Khata:** Compare normalized calendar dates and add settlement amounts numerically.
-3. **Sellable stock and cancellation:** Allow checkout to sell the last available unit and return cancelled order quantities to stock.
-
 Each fix was handled test first: add a focused regression test, confirm the current behavior fails it, apply the scoped fix, then run `node --test`.
 
 ## Before and after
@@ -32,17 +28,23 @@ Screenshots use sample customer data. Each pair is displayed at a medium width f
 
 ### Ticket 1 · Invoice GST and total
 
+**Invoice GST and total:** Reuse checkout pricing for HSN GST, capped coupon discounts, and totals.
+
 | Before | After |
 | --- | --- |
 | <img src="docs/screenshots/ticket-1-invoice-before.png" alt="Invoice before the GST and coupon calculation fix" width="480"> | <img src="docs/screenshots/ticket-1-invoice-after.png" alt="Invoice after the GST and coupon calculation fix" width="480"> |
 
 ### Ticket 2 · Order history and Khata
 
+**Order history and Khata:** Compare normalized calendar dates and add settlement amounts numerically.
+
 | Before | After |
 | --- | --- |
 | <img src="docs/screenshots/ticket-2-history-before.png" alt="Order history before sorting fix" width="480"> | <img src="docs/screenshots/ticket-2-history-after.png" alt="Order history after sorting fix" width="480"> |
 
 ### Ticket 3 · Sellable stock and cancellation
+
+**Sellable stock and cancellation:** Allow checkout to sell the last available unit and return cancelled order quantities to stock.
 
 | Before | After |
 | --- | --- |
