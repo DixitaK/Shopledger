@@ -26,28 +26,25 @@ Each fix was handled test first: add a focused regression test, confirm the curr
 
 Screenshots use sample customer data. Each pair is displayed at a medium width for quick comparison.
 
-### Ticket 1 · Invoice GST and total
-
+### Ticket 1
 **Invoice GST and total:** Reuse checkout pricing for HSN GST, capped coupon discounts, and totals.
 
 | Before | After |
 | --- | --- |
-| <img src="docs/screenshots/ticket-1-invoice-before.png" alt="Invoice before the GST and coupon calculation fix" width="480"> | <img src="docs/screenshots/ticket-1-invoice-after.png" alt="Invoice after the GST and coupon calculation fix" width="480"> |
+| <img src="docs/screenshots/ticket-1-invoice-before.png" alt="Invoice before the GST and coupon calculation fix" width="360"> | <img src="docs/screenshots/ticket-1-invoice-after.png" alt="Invoice after the GST and coupon calculation fix" width="360"> |
 
-### Ticket 2 · Order history and Khata
-
+### Ticket 2
 **Order history and Khata:** Compare normalized calendar dates and add settlement amounts numerically.
 
 | Before | After |
 | --- | --- |
-| <img src="docs/screenshots/ticket-2-history-before.png" alt="Order history before sorting fix" width="480"> | <img src="docs/screenshots/ticket-2-history-after.png" alt="Order history after sorting fix" width="480"> |
+| <img src="docs/screenshots/ticket-2-history-before.png" alt="Order history before sorting fix" width="360"> | <img src="docs/screenshots/ticket-2-history-after.png" alt="Order history after sorting fix" width="360"> |
 
-### Ticket 3 · Sellable stock and cancellation
-
+### Ticket 3
 **Sellable stock and cancellation:** Allow checkout to sell the last available unit and return cancelled order quantities to stock.
 
 | Before | After |
 | --- | --- |
-| <img src="docs/screenshots/ticket-3-stock-before.png" alt="Inventory dashboard before the sellable stock fix" width="480"> | <img src="docs/screenshots/ticket-3-stock-after.png" alt="Inventory dashboard after the sellable stock fix" width="480"> |
+| <img src="docs/screenshots/ticket-3-stock-before.png" alt="Inventory dashboard before the sellable stock fix" width="360"> | <img src="docs/screenshots/ticket-3-stock-after.png" alt="Inventory dashboard after the sellable stock fix" width="360"> |
 
 The Ticket 3 images show the stock dashboard state. The regression tests cover selling the final sellable unit and restoring stock when a pending order is cancelled.
